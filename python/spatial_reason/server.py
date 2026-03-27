@@ -33,25 +33,20 @@ def list_component_types() -> str:
 
 
 @mcp.tool()
-def place_component(
+def place_first(
     id: str,
     component_type: str,
-    x_mm: float,
-    y_mm: float,
     rotation: str = "R0",
 ) -> str:
-    """Place a component at an absolute position on the board.
+    """Place the first component on the board (at the origin). Use this only for the very first component. All subsequent components must use place_relative or place_aligned.
 
-    Coordinates snap to the 0.25mm grid.
     Args:
         id: Unique identifier for this component (e.g., "R1", "U1")
         component_type: Type of component (use list_component_types to see options)
-        x_mm: X position in millimeters
-        y_mm: Y position in millimeters
         rotation: Rotation: "R0", "R90", "R180", "R270"
     """
     try:
-        comp = board.place_absolute(id, component_type, x_mm, y_mm, rotation)
+        comp = board.place_absolute(id, component_type, 0.0, 0.0, rotation)
         return format_placed(comp)
     except ValueError as e:
         return str(e)
