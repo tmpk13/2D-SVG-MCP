@@ -1,0 +1,17 @@
+[project]
+name = "spatial-reason"
+version = "0.1.0"
+requires-python = ">=3.11"
+dependencies = [
+    "maturin>=1.12.6",
+    "mcp[cli]>=1.0",
+]
+
+[build-system]
+requires = ["maturin>=1.7"]
+build-backend = "maturin"
+
+[tool.maturin]
+python-source = "python"
+module-name = "spatial_reason._native"
+features = ["pyo3/extension-module"]

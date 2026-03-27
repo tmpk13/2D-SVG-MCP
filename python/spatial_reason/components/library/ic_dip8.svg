@@ -1,0 +1,14 @@
+<g class="component">
+  <rect x="0.5" y="0.5" width="8.5" height="5.35" rx="0.2" />
+  <circle cx="1.2" cy="1.2" r="0.4" fill="none" stroke="#333" stroke-width="0.08" />
+  <!-- Pin 1-4 (top) -->
+  <rect x="-0.25" y="-0.5" width="0.5" height="0.6" fill="#999" />
+  <rect x="2.29" y="-0.5" width="0.5" height="0.6" fill="#999" />
+  <rect x="4.83" y="-0.5" width="0.5" height="0.6" fill="#999" />
+  <rect x="7.37" y="-0.5" width="0.5" height="0.6" fill="#999" />
+  <!-- Pin 5-8 (bottom) -->
+  <rect x="7.37" y="6.25" width="0.5" height="0.6" fill="#999" />
+  <rect x="4.83" y="6.25" width="0.5" height="0.6" fill="#999" />
+  <rect x="2.29" y="6.25" width="0.5" height="0.6" fill="#999" />
+  <rect x="-0.25" y="6.25" width="0.5" height="0.6" fill="#999" />
+</g>

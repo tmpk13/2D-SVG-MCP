@@ -1,0 +1,7 @@
+<g class="component">
+  <rect x="0" y="0" width="2" height="1.25" rx="0.1" />
+  <rect x="0" y="0.15" width="0.35" height="0.95" fill="#c4a34a" />
+  <rect x="1.65" y="0.15" width="0.35" height="0.95" fill="#c4a34a" />
+  <line x1="0.85" y1="0.2" x2="0.85" y2="1.05" stroke="#666" stroke-width="0.08" />
+  <line x1="1.15" y1="0.2" x2="1.15" y2="1.05" stroke="#666" stroke-width="0.08" />
+</g>

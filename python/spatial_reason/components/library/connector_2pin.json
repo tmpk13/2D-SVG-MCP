@@ -1,0 +1,9 @@
+{
+  "type_name": "connector_2pin",
+  "width_mm": 5.08,
+  "height_mm": 2.54,
+  "features": [
+    {"name": "pin_1", "x_mm": 1.27, "y_mm": 1.27},
+    {"name": "pin_2", "x_mm": 3.81, "y_mm": 1.27}
+  ]
+}

@@ -1,0 +1,5 @@
+<g class="component">
+  <rect x="0" y="0" width="2" height="1.25" rx="0.1" />
+  <polygon points="0.6,0.25 1.2,0.625 0.6,1.0" fill="#4ecdc4" stroke="#333" stroke-width="0.05" />
+  <line x1="1.2" y1="0.25" x2="1.2" y2="1.0" stroke="#333" stroke-width="0.08" />
+</g>
